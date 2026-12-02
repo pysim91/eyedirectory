@@ -1818,13 +1818,13 @@
     "telephone": "020 3312 5791\n020 3312 3245"
   },
   "Whipps Cross University Hospital|51.5786|0.0023": {
-    "cover": "Weekdays:\n08:30-16:30 GP/optometrist/AA referral only\n17:00-08:00 On call ophthalmologist via switchboard\nWeekend: \nPreferable to refer to ophthalmologist on call via switchboard prior to sending patient to A&E.\n\nAll referrals must be discussed with the ophthalmologist on call, and if accepted to attend via the main A&E, unless advised otherwise. Contact is through the main switchboard.\n\nNo on-site ophthalmologist between 9pm to 9am. The out-of-hours non-resident on call ophthalmologist can be contacted for clinician to clinician emergency advice and referrals via switchboard.",
+    "cover": "Walk in service\n\nNo on-site ophthalmologist between 9pm to 9am. The out-of-hours non-resident on call ophthalmologist can be contacted for clinician to clinician emergency advice and referrals via switchboard",
     "email": "bartshealth.whippsurgenteye@nhs.net",
     "lat": 51.5785992,
     "lon": 0.00232289999996738,
     "name": "Whipps Cross University Hospital",
-    "serviceLevel": "booked",
-    "telephone": "0208 539 5522 Ext: 6940/6939/6500/6777\nReception 25715\n\nMobile 07971655894 (Mon-Fri 09:00- 17.00) DO NOT GIVE THIS MOBILE NUMBER OUT TO PATIENTS"
+    "serviceLevel": "walk-in",
+    "telephone": "0208 539 5522 ext 25715 & 26939"
   },
   "Whittington Hospital|51.5666|-0.1399": {
     "cover": "Some eye services. Emergency care covered by Royal Free",
