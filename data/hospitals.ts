@@ -359,20 +359,11 @@ Pupil responses`,
     country: `England`,
     lat: 51.5785992,
     lon: 0.00232289999996738,
-    serviceLevel: "booked",
-    cover: `Weekdays:
-08:30-16:30 GP/optometrist/AA referral only
-17:00-08:00 On call ophthalmologist via switchboard
-Weekend:
-Preferable to refer to ophthalmologist on call via switchboard prior to sending patient to A&E.
+    serviceLevel: "walk-in",
+    cover: `Walk in service
 
-All referrals must be discussed with the ophthalmologist on call, and if accepted to attend via the main A&E, unless advised otherwise. Contact is through the main switchboard.
-
-No on-site ophthalmologist between 9pm to 9am. The out-of-hours non-resident on call ophthalmologist can be contacted for clinician to clinician emergency advice and referrals via switchboard.`,
-    telephone: `0208 539 5522 Ext: 6940/6939/6500/6777
-Reception 25715
-
-Mobile 07971655894 (Mon-Fri 09:00- 17.00) DO NOT GIVE THIS MOBILE NUMBER OUT TO PATIENTS`,
+No on-site ophthalmologist between 9pm to 9am. The out-of-hours non-resident on call ophthalmologist can be contacted for clinician to clinician emergency advice and referrals via switchboard`,
+    telephone: `0208 539 5522 ext 25715 & 26939`,
     email: `bartshealth.whippsurgenteye@nhs.net`,
   },
   {
