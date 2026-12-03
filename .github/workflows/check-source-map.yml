@@ -101,3 +101,21 @@ jobs:
                 '```',
               ].join('\n'),
             });
+
+      - name: Record a heartbeat commit so GitHub doesn't auto-disable this schedule
+        # GitHub auto-disables scheduled workflows after 60 days with no
+        # repository activity -- a scheduled run firing successfully does
+        # NOT count as activity, only pushed commits do. This keeps a push
+        # landing on main every run (~14-16 days) regardless of outcome, so
+        # the fortnightly digest can't go silent just because the source map
+        # itself had nothing to report for a couple of months.
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          date -u +"Last checked: %Y-%m-%dT%H:%M:%SZ (run ${{ github.run_id }})" > scripts/last-checked.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/last-checked.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Record fortnightly check heartbeat"
+            git push origin HEAD:main
+          fi
