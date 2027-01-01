@@ -592,22 +592,6 @@ Eye casualty alternative direct extension: 5948
     email: `ekhuft.urgenteye@nhs.net`,
   },
   {
-    slug: `optegra-barnet`,
-    name: `Optegra`,
-    city: `Barnet`,
-    region: `London`,
-    country: `England`,
-    lat: 51.5922329,
-    lon: -0.2538937,
-    serviceLevel: "booked",
-    cover: `Only for patients within 3 months of surgery with Optegra`,
-    telephone: `08:00-18:00 Mon-Fri:
-020 3137 9418
-Outside these hours:
-07769 263 571`,
-    email: ``,
-  },
-  {
     slug: `frimley-park-hospital-surrey-heath`,
     name: `Frimley Park Hospital`,
     city: `Surrey Heath`,
