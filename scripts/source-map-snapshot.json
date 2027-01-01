@@ -944,15 +944,6 @@
     "serviceLevel": "none",
     "telephone": ""
   },
-  "Optegra|51.5922|-0.2539": {
-    "cover": "Only for patients within 3 months of surgery with Optegra",
-    "email": "",
-    "lat": 51.5922329,
-    "lon": -0.2538937,
-    "name": "Optegra",
-    "serviceLevel": "booked",
-    "telephone": "08:00-18:00 Mon-Fri: \n020 3137 9418\nOutside these hours:\n07769 263 571"
-  },
   "Orpington Hospital|51.3624|0.0951": {
     "cover": "Part of King's College Hospitals NHS Foundation Trust",
     "email": "Kch-tr.qmsrapideyeservice-referral@nhs.net",
